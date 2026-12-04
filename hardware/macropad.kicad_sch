@@ -4922,10 +4922,6 @@
 		(uuid "40cab24c-9b3e-4a4f-97b5-05f652e03029")
 	)
 	(no_connect
-		(at 179.07 132.08)
-		(uuid "4e28ea91-deb2-4520-9c86-97e799376b73")
-	)
-	(no_connect
 		(at 267.97 27.94)
 		(uuid "52c95f94-9df2-45f1-bff2-20517c3ba815")
 	)
@@ -4936,6 +4932,10 @@
 	(no_connect
 		(at 179.07 137.16)
 		(uuid "66458f0d-3743-4b09-ad96-d81b2c127c1d")
+	)
+	(no_connect
+		(at 179.07 116.84)
+		(uuid "664918d5-31ec-490e-8411-577467d7902b")
 	)
 	(no_connect
 		(at 179.07 139.7)
@@ -5573,16 +5573,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 116.84) (xy 182.88 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65b56fe5-1020-4dfe-b12f-ac2906601cea")
-	)
-	(wire
-		(pts
 			(xy 139.7 179.07) (xy 139.7 176.53)
 		)
 		(stroke
@@ -5630,6 +5620,16 @@
 			(type default)
 		)
 		(uuid "73fe1a36-0e84-4a0a-b468-d0976ccca676")
+	)
+	(wire
+		(pts
+			(xy 179.07 132.08) (xy 182.88 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7630abaa-1c21-4169-928a-3e0973175f70")
 	)
 	(wire
 		(pts
@@ -6391,6 +6391,16 @@
 		)
 		(uuid "065a3a57-71c4-4f70-88cb-7790acc3a27a")
 	)
+	(label "SPI_SCK"
+		(at 223.52 161.29 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "06ae2e00-6715-4a9c-8414-c9065ac4feb1")
+	)
 	(label "SPI_MISO"
 		(at 182.88 78.74 0)
 		(effects
@@ -6400,16 +6410,6 @@
 			(justify left bottom)
 		)
 		(uuid "0746587f-aeba-4cb0-910e-8ca260886cdf")
-	)
-	(label "SPI_CS"
-		(at 182.88 116.84 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "08456910-9ed3-4e2a-b9ba-abbf6a75bb18")
 	)
 	(label "GPIO13"
 		(at 200.66 142.24 0)
@@ -6451,7 +6451,7 @@
 		)
 		(uuid "36a8753c-7dd7-46cb-ab9b-d09372a983a1")
 	)
-	(label "SPI_MISO"
+	(label "SPI_CS"
 		(at 226.06 161.29 90)
 		(effects
 			(font
@@ -6459,7 +6459,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3af77304-7adb-4b78-aa5a-e310db4bd444")
+		(uuid "38f75ef1-89b4-49b1-8acd-43a7ace52bed")
 	)
 	(label "QSPI_SD2"
 		(at 120.65 121.92 0)
@@ -6521,16 +6521,6 @@
 		)
 		(uuid "5629bf8c-78ae-4056-8602-06979786ce27")
 	)
-	(label "SPI_CS"
-		(at 223.52 161.29 90)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "58bbb39a-d559-4bb2-b082-ecf99ea5d847")
-	)
 	(label "QSPI_SD1"
 		(at 209.55 97.79 0)
 		(effects
@@ -6571,16 +6561,6 @@
 		)
 		(uuid "5ef5596d-e8f5-48bb-bce6-5aeee65edaf7")
 	)
-	(label "SPI_SCK"
-		(at 220.98 161.29 90)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "62e2b3f3-63a7-4d3c-b696-650d23874f16")
-	)
 	(label "SW2"
 		(at 179.07 99.06 0)
 		(effects
@@ -6590,16 +6570,6 @@
 			(justify left bottom)
 		)
 		(uuid "685ed8da-80bf-46ac-b436-3ce83a58668c")
-	)
-	(label "SPI_MOSI"
-		(at 218.44 161.29 90)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "69bb7200-94c2-42a7-8e96-be0ed53d6fa6")
 	)
 	(label "QSPI_SD3"
 		(at 209.55 102.87 0)
@@ -6650,6 +6620,16 @@
 			(justify left bottom)
 		)
 		(uuid "7a73140d-6b7d-41ec-ae1c-072ccc022c4b")
+	)
+	(label "SPI_CS"
+		(at 182.88 132.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d32b8a8-a97d-40b4-a361-f82bed929fa1")
 	)
 	(label "QSPI_SS"
 		(at 120.65 111.76 0)
@@ -6771,6 +6751,16 @@
 		)
 		(uuid "ba136de0-0dc2-4b3f-84d8-50546f0b0ecd")
 	)
+	(label "SPI_MOSI"
+		(at 220.98 161.29 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c2a44088-ce5a-4eb3-95dc-9de3da4786ae")
+	)
 	(label "SW4"
 		(at 63.5 111.76 0)
 		(effects
@@ -6850,6 +6840,16 @@
 			(justify right bottom)
 		)
 		(uuid "e6e8d186-d995-45d2-987c-5ae9cdd5dc63")
+	)
+	(label "SPI_MISO"
+		(at 218.44 161.29 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9ccfc0f-abbb-4446-b9f5-3453beacc69f")
 	)
 	(label "QSPI_SS"
 		(at 209.55 90.17 0)
@@ -7880,7 +7880,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "X6511FRS-04-C85D30"
+		(property "Value" "HX PM2.54-1x4P WT"
 			(at 212.09 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7891,7 +7891,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "macropad:X6511FRS-04-C85D30"
+		(property "Footprint" "macropad:HX_PM2.54-1x4P_WT"
 			(at 205.74 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7902,7 +7902,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2208221800_XKB-Connection-X6511FRS-04-C85D30_C5142237.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C46061768.pdf"
 			(at 208.28 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7924,7 +7924,31 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5142237"
+		(property "FT Rotation Offset" "180"
+			(at 208.28 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Position Offset" "0,-6.8"
+			(at 208.28 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C46061768"
 			(at 208.28 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10159,6 +10183,18 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 46.99 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "TAJB226K016RNJ"
 			(at 46.99 81.28 0)
 			(hide yes)
@@ -11062,7 +11098,7 @@
 				)
 			)
 		)
-		(property "Value" "X6511FRS-04-C85D30"
+		(property "Value" "HX PM2.54-1x4P WT"
 			(at 259.08 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11072,7 +11108,7 @@
 				)
 			)
 		)
-		(property "Footprint" "macropad:X6511FRS-04-C85D30"
+		(property "Footprint" "macropad:HX_PM2.54-1x4P_WT"
 			(at 262.89 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -11083,7 +11119,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2208221800_XKB-Connection-X6511FRS-04-C85D30_C5142237.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C46061768.pdf"
 			(at 260.35 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11105,7 +11141,31 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5142237"
+		(property "FT Rotation Offset" "180"
+			(at 260.35 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Position Offset" "0,-6.8"
+			(at 260.35 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C46061768"
 			(at 260.35 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -13517,6 +13577,18 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 153.67 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "RP2350A"
 			(at 153.67 116.84 0)
 			(hide yes)
@@ -14819,6 +14891,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 158.75 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16394,7 +16478,7 @@
 				)
 			)
 		)
-		(property "Value" "X6511FRS-04-C85D30"
+		(property "Value" "HX PM2.54-1x4P WT"
 			(at 222.25 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16404,7 +16488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "macropad:X6511FRS-04-C85D30"
+		(property "Footprint" "macropad:HX_PM2.54-1x4P_WT"
 			(at 215.9 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16415,7 +16499,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2208221800_XKB-Connection-X6511FRS-04-C85D30_C5142237.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C46061768.pdf"
 			(at 231.14 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -16437,7 +16521,31 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5142237"
+		(property "FT Rotation Offset" "180"
+			(at 215.9 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Position Offset" "0,-6.8"
+			(at 215.9 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C46061768"
 			(at 215.9 153.67 0)
 			(hide yes)
 			(show_name no)
